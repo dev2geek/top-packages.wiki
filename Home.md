@@ -1,3 +1,5 @@
+[[TOC]]
+
 Welcome to the top-packages wiki!
 
 ## help1
